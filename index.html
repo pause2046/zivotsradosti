@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="cs" data-type="service" data-radius="soft" data-buttons="solid" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Markéta Bernatová: kineziologie One Brain® v Brně</title>
+<meta name="claude:search" content="Jednostránkový web kineziologické praxe v Brně: představení metody One Brain® (Three In One Concepts®), průběh sezení, o terapeutce, hodnoty, časté otázky a kontakt. Teplé zemité barvy, fotky české přírody, kulatý portrét a botanická kresba kapradí. Návrh osobního webu terapeutky.">
+<meta name="description" content="Osobní kineziologická sezení metodou Three In One Concepts® (One Brain®) v Brně. Práce se stresem a s emocemi, které jsou s ním spojené. Sezení trvá 60 až 90 minut.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Markéta Bernatová, kineziologie One Brain® v Brně">
+<meta property="og:description" content="Osobní sezení metodou Three In One Concepts® v Brně, 60 až 90 minut.">
+<meta property="og:image" content="share.jpg">
+<meta property="og:locale" content="cs_CZ">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta name="theme-color" content="#f5ebe0">
+<!-- <link rel="canonical" href="https://zivotsradosti.cz/"> až bude doména koupená -->
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<link rel="preload" href="fonts/youngserif-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/gabarito-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face { font-family: "Young Serif"; src: url(fonts/youngserif-latin-ext.woff2) format("woff2"); font-weight: 400; font-style: normal; font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Young Serif"; src: url(fonts/youngserif-latin.woff2) format("woff2"); font-weight: 400; font-style: normal; font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Gabarito"; src: url(fonts/gabarito-latin-ext.woff2) format("woff2"); font-weight: 400 900; font-style: normal; font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Gabarito"; src: url(fonts/gabarito-latin.woff2) format("woff2"); font-weight: 400 900; font-style: normal; font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+</style>
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<style>
+:root {
+  --p-bg: #f5ebe0; --p-surface: #f1cfbe; --p-ink: #4a3428; --p-muted: #6b574b;
+  --p-accent: #9e5238; --p-accent-ink: #f5ebe0; --p-action: #9e5238; --p-action-ink: #f5ebe0;
+  --p-inv-bg: #4a3428; --p-inv-surface: #553f33; --p-inv-ink: #f5ebe0; --p-inv-muted: #bfb0a5;
+  --p-inv-accent: #f5ebe0; --p-inv-accent-ink: #4a3428; --p-inv-action: #f5ebe0; --p-inv-action-ink: #4a3428;
+  /* písma klientky (Young Serif + Gabarito, OFL, na vlastním serveru) místo rozdaného páru */
+  --font-display: "Young Serif", Georgia, serif;
+  --font-text: "Gabarito", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.01em;
+  --display-tracking-xl: -0.018em;
+  --clay: #d3a768; --cinnamon: #bf694c;
+}
+/* page CSS: jen co sada nemá */
+body { font-size: 17px; }
+.nav__logo img { display: block; height: 40px; width: auto; }
+.hero__portrait { display: flex; align-items: center; gap: var(--s-4); }
+.hero__portrait img { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; flex: none; }
+.hero__portrait .ly-float__title { font-family: var(--font-display); font-size: 20px; font-weight: 400; }
+.quote-line { font: 400 var(--t-lead)/1.45 var(--font-display); color: var(--ink); max-width: 34ch; }
+.quote-line::before { content: ""; display: block; width: 40px; height: 2px; background: var(--cinnamon); margin-bottom: var(--s-4); }
+.note { font-size: var(--t-small); color: var(--muted); max-width: 46ch; }
+.figure { margin: 0; border-radius: var(--r-lg); overflow: hidden; height: 100%; min-height: 0; }
+.figure > img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.split-media { align-self: stretch; }
+.leaf { position: absolute; pointer-events: none; background: var(--clay); opacity: .45; z-index: 0;
+  -webkit-mask: var(--m) center / contain no-repeat; mask: var(--m) center / contain no-repeat; }
+.leaf--fern { --m: url(img/kapradi-list-1.svg); width: 150px; height: 322px; }
+section { position: relative; }
+.rows--plain > li { grid-template-columns: minmax(0, 1fr); }
+.rows--plain .rows__name { font-weight: 400; }
+#pomoc .note { margin-top: var(--s-5); }
+@media (min-width: 1024px) and (max-height: 820px) { #pomoc .rows > li { padding-block: var(--s-3); } #pomoc .rows > li:first-child { padding-top: 0; } }
+.timeline > li { grid-template-columns: 9ch minmax(0, 1fr); }
+.timeline .rows__value { grid-column: 1; text-align: left; font-family: var(--font-display); color: var(--ink); }
+.timeline .rows__name { grid-column: 2; font-weight: 400; }
+.mo-pc__steps h3 { font-family: var(--font-display); }
+.close__media { min-height: 260px; }
+.rows--plain > li:first-child { padding-top: 0; }
+.col-media { display: flex; flex-direction: column; gap: var(--s-5); align-self: stretch; }
+.col-media > .figure--fill { flex: 1 1 0; min-height: 200px; height: auto; margin-top: var(--s-3); }
+.figure--faq { height: 600px; }
+.figure--faq2 { height: 606px; margin: 0; }
+@media (min-width: 1024px) { #metoda .figure { min-height: 660px; } }
+.closing__links { position: relative; }
+.closing__links > .leaf--fern { right: 0; bottom: 8px; width: 120px; height: 258px; }
+.nav__logo img { height: 50px; }
+.hero__portrait .ly-float__title { white-space: nowrap; }
+@media (min-width: 1024px) {
+  .hero__grid > .hero__text { height: 100%; display: flex; flex-direction: column; }
+  .hero__grid > .hero__text > .hero-facts { margin-top: auto; }
+}
+@media (max-width: 1023px) {
+      .figure, .figure--tall, .figure--faq, .col-media > .figure--fill { height: auto; flex: none; aspect-ratio: 4 / 3; margin-top: var(--s-6); }
+  .leaf, .figure--faq { display: none; }
+  .figure--faq2 { aspect-ratio: 5 / 2 !important; }
+}
+@media (max-width: 1279px) {
+  #otazky .figure--faq { display: none; }
+  main > #otazky.g2 > .wrap { display: flex; flex-direction: column; row-gap: var(--s-5); }
+  main > #otazky.g2 > .wrap > * { align-self: stretch; }
+  #otazky .grid > .span-5, #otazky .grid > .faq { grid-column: 1 / -1; }
+}
+@media (min-width: 1024px) and (max-width: 1279px) { #otazky .figure--faq2 { display: none; } }
+@media (max-width: 1023px) {
+  #sezeni .mo-pc__visual > img { aspect-ratio: 16 / 9; }
+}
+@media (max-width: 639px) {
+  .hero__portrait img { width: 56px; height: 56px; }
+  .hero__portrait .ly-float__title { font-size: 17px; }
+  .hero__portrait { right: var(--s-5); }
+  #sezeni .mo-pc__visual > img { aspect-ratio: 2 / 1; }
+  main > #sezeni[data-moment]:not(.is-live) { min-height: calc(2 * 100lvh); }
+}
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js"><link rel="modulepreload" href="assets/moments/lib.js"><link rel="modulepreload" href="assets/moments/pinned-chapters/moment.js">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "#marketa",
+      "name": "Markéta Bernatová",
+      "jobTitle": "Facilitátorka metody Three In One Concepts® (One Brain®)",
+      "knowsAbout": ["kineziologie", "One Brain", "Three In One Concepts", "práce se stresem"],
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "name": "Basic Consultant Facilitator Certification, Three In One Concepts",
+        "dateCreated": "2026-06-21"
+      },
+      "workLocation": { "@type": "Place", "address": { "@type": "PostalAddress", "addressLocality": "Brno", "addressCountry": "CZ" } }
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "#sluzba",
+      "name": "Kineziologie One Brain® – Markéta Bernatová",
+      "description": "Osobní kineziologická sezení metodou Three In One Concepts® (One Brain®) v Brně. Práce se stresem a s emocemi, které jsou s ním spojené. Nenahrazuje lékařskou ani psychologickou péči.",
+      "founder": { "@id": "#marketa" },
+      "areaServed": { "@type": "City", "name": "Brno" },
+      "address": { "@type": "PostalAddress", "addressLocality": "Brno", "addressCountry": "CZ" },
+      "availableLanguage": "cs"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Je možné na sezení objednat i dítě?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ano. S dětmi se dá pracovat samostatně nebo přes rodiče. Do 18 let doporučuji přítomnost rodiče na sezení, případně podle dohody."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Mohu přijít, když beru léky nebo jsem v léčbě?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sezení nedoporučuji lidem v péči psychologa nebo psychiatra ani v době, kdy jste jakkoli zdravotně indisponovaní, i krátkodobě. Kineziologie nenahrazuje lékařské vyšetření, pracuje jen se stresem."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kde sezení probíhají?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Osobně v Brně. Online sezení nenabízím, metoda potřebuje osobní setkání."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Může se po sezení objevit nějaká nežádoucí reakce?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Metoda pracuje výhradně se stresem a s emocemi, které jsou s ním spojené. Neprovádím žádná vyšetření a nepředepisuji žádné léky."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Jak často se doporučuje sezení absolvovat?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Počet sezení záleží na Vašich potřebách. Objednáváte se, když to sami uznáte za vhodné. Mezi sezeními doporučuji odstup aspoň 2 měsíce, aby se předchozí téma stihlo zpracovat."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Můžu přijít na jedno sezení a další až za rok?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ano. Na sezení se většinou probírá to, co Vás v tu chvíli trápí nejvíc, takže dlouhá pauza práci v rámci jednoho sezení neovlivní. Jako všude jinde ale platí, že pravidelnost pomáhá."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<!-- type: service
+     deal: hero split (deal.mjs; the photo hero dealt first was dealt again: Lucie's rule, a photograph must not hold
+     the first screen), nav nav-split, close close-photo, footer footer-columns, rhythm surface-pairs, buttons solid,
+     mark: the client's own logo. Palette: the client's own colours through start.mjs brand. Type: the client's own
+     faces (Young Serif + Gabarito), self-hosted.
+     moments: pinned-chapters in #sezeni -->
+<header class="nav nav--split">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Přejít na obsah</a>
+    <a class="nav__logo" href="#top"><img src="img/logo.svg" alt="Markéta Bernatová, život s radostí" width="182" height="50"></a>
+    <nav class="nav__links" aria-label="Hlavní">
+      <div class="nav__item"><a class="nav__link" href="#metoda">Metoda</a></div>
+      <div class="nav__item"><a class="nav__link" href="#sezeni">Sezení</a></div>
+      <div class="nav__item"><a class="nav__link" href="#o-mne">O mně</a></div>
+      <div class="nav__item"><a class="nav__link" href="#otazky">Otázky</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="mailto:kontakt@zivotsradosti.example">Napište mi e-mail</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--split" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text grid hero__grid">
+      <div class="hero__text span-5">
+        <p class="hero__kicker"><span class="dot" aria-hidden="true"></span>Markéta Bernatová, certifikovaná facilitátorka od roku 2026</p>
+        <h1 id="hero-h">Kineziologie One Brain® v Brně</h1>
+        <p class="hero__lead">Pomáhám lidem, které dlouho drží stres, a těm, kdo stojí na rozcestí a hledají novou cestu. Osobní sezení metodou Three In One Concepts® trvá 60 až 90 minut.</p>
+        <div class="btn-row"><a class="btn btn--primary" href="mailto:kontakt@zivotsradosti.example">Napište mi e-mail</a><a class="btn btn--secondary" href="tel:+420000000000">Zavolejte mi</a></div>
+        <dl class="hero-facts">
+          <div><dt>Sezení</dt><dd>60 až 90 minut</dd></div>
+          <div><dt>Kde</dt><dd>Osobně v Brně</dd></div>
+          <div><dt>Certifikace</dt><dd>Červen 2026</dd></div>
+        </dl>
+      </div>
+      <div class="hero__media span-6 start-7">
+        <img src="img/uvod-cesta.webp" alt="Polní cesta k obzoru se sluncem nad krajinou" style="--ly-pos: 50% 62%" width="1300" height="1733" fetchpriority="high">
+        <div class="ly-float hero__portrait">
+          <img src="img/marketa-portret-kruh.webp" alt="Markéta Bernatová" width="240" height="240">
+          <div>
+            <div class="ly-float__title">Markéta Bernatová</div>
+            <div class="ly-float__row"><span>Sezení osobně v Brně</span></div>
+          </div>
+        </div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section" id="pomoc" aria-labelledby="pomoc-h">
+    <div class="wrap grid grid--top">
+      <div class="span-5">
+        <div class="section-head">
+          <h2 id="pomoc-h">Témata, se kterými za mnou můžete přijít</h2>
+          <p>Na sezení se zaměříme na téma, které Vás teď tíží nejvíc, a na stres, který je s ním spojený.</p>
+        </div>
+        <ul class="rows rows--plain">
+          <li><span class="rows__name">Pořád dokola prožíváte stejný stres kvůli jedné situaci, na kterou nemůžete přestat myslet.</span></li>
+          <li><span class="rows__name">Na některé věci reagujete víc, než byste chtěli. Podráždění, strach nebo slzy přijdou znovu a znovu.</span></li>
+          <li><span class="rows__name">Máte pocit, že v životě nemáte jinou volbu a točíte se v kruhu stejných rozhodnutí.</span></li>
+          <li><span class="rows__name">Chtěli byste na takové chvíle reagovat jinak a brát je s větší lehkostí.</span></li>
+          <li><span class="rows__name">Vaše dítě něco dlouhodobě trápí, třeba ve škole nebo mezi kamarády. S dětmi lze pracovat samostatně i přes Vás jako rodiče.</span></li>
+        </ul>
+        <p class="note">Kineziologie nenahrazuje lékařskou ani psychologickou péči.</p>
+      </div>
+      <figure class="figure split-media span-6 start-7"><img src="img/pomoc-kapradi.webp" alt="Lesní pěšina lemovaná kapradím" width="1000" height="750" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <section class="section" id="metoda" aria-labelledby="metoda-h">
+    <div class="wrap grid grid--top">
+      <div class="span-5">
+        <div class="section-head">
+          <h2 id="metoda-h">Metoda Three In One Concepts®</h2>
+          <p>U nás ji znáte také jako One Brain® nebo metodu 3v1. Propojuje to, co cítíte a prožíváte, s tím, co si myslíte, a s tělem, na kterém se prožitky projevují.</p>
+        </div>
+        <ul class="rows">
+          <li><span class="rows__name">Pracuje se stresem</span><p>Všímá si, jak na Vás dopadají události, které jste prožili nebo právě prožíváte. Nic nevyšetřuje a nic nepředepisuje.</p></li>
+          <li><span class="rows__name">Svalový test na rukou</span><p>Jemným testováním svalů hledáme, které korekce jsou pro Vás v tu chvíli potřebné.</p></li>
+          <li><span class="rows__name">Korekce</span><p>Jednoduché nápravné techniky, které pomáhají projít téma, ve kterém se necítíte dobře.</p></li>
+        </ul>
+      </div>
+      <figure class="figure split-media span-6 start-7"><img src="img/metoda-strom.webp" alt="Strom s rozložitou korunou v parku" width="1000" height="1333" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <section class="section" id="sezeni" style="--h: 2; --hm: 2" data-moment="pinned-chapters" aria-labelledby="sezeni-h">
+    <div class="wrap mo-pc__grid">
+      <div class="mo-pc__text">
+        <h2 id="sezeni-h">Jak probíhá sezení</h2>
+        <p class="quote-line">Život může být plný radosti, spokojenosti, přijetí a vlastních voleb. Stačí najít správný směr.</p>
+        <ol class="mo-pc__steps">
+          <li class="mo-pc__step">
+            <h3>Téma, které Vás teď tíží</h3>
+            <p>Nejdřív spolu pojmenujeme, na čem chcete pracovat. Většinou je to situace, která Vás teď trápí nejvíc.</p>
+            <figure class="mo-pc__visual"><img src="img/sezeni-1-lavka.webp" alt="Dřevěná lávka přes potok v lese" width="1300" height="975"></figure>
+          </li>
+          <li class="mo-pc__step">
+            <h3>Svalový test a korekce</h3>
+            <p>Testováním svalů na rukou najdeme korekce, které Vás procesem provedou.</p>
+            <figure class="mo-pc__visual"><img src="img/sezeni-2-mech.webp" alt="Mechem porostlý kmen v lese" width="1300" height="975"></figure>
+          </li>
+          <li class="mo-pc__step">
+            <h3>Návrat k začátku vzorce</h3>
+            <p>Dnešní reakce často vycházejí ze starých vzorců. Postupně se dostaneme do věku, kdy vznikly.</p>
+            <figure class="mo-pc__visual"><img src="img/sezeni-3-udoli.webp" alt="Louka v údolí s kopci v dálce" width="1300" height="975"></figure>
+          </li>
+          <li class="mo-pc__step">
+            <h3>Nová volba pro dnešek</h3>
+            <p>Až se příště dostanete do podobné situace, může být Vaše odpověď Vaší svobodnou volbou.</p>
+            <figure class="mo-pc__visual"><img src="img/sezeni-4-louka.webp" alt="Louka a stromy při západu slunce" width="1300" height="975"></figure>
+          </li>
+        </ol>
+      </div>
+      <div class="mo-pc__visuals frame"></div>
+    </div>
+  </section>
+
+  <section class="section ground-surface" id="o-mne" aria-labelledby="o-mne-h">
+    <div class="wrap grid grid--top">
+      <div class="span-5 stack-5">
+        <div class="section-head">
+          <h2 id="o-mne-h">O mně</h2>
+          <p class="quote-line">Cestu k životu v radosti má otevřenou každý z nás. Jsem tu pro ty, kteří cítí potřebu pomoci s navedením na její začátek.</p>
+        </div>
+        <p>Jmenuji se Markéta Bernatová. K metodě Three In One Concepts® jsem se poprvé dostala v roce 2009 jako klientka, v době, kdy jsem už nevěřila, že by se mi mohlo dařit dobře. Postupně se měnilo moje nastavení i to, jak prožívám, co mě potkává.</p>
+        <p>Ve 43 letech jsem se přihlásila na vysokou školu a úspěšně ji vystudovala. Dnes studuji doktorát na Zahradnické fakultě v Lednici. Krajinu vnímám podobně jako člověka: i v ní hledám soulad a harmonii, stejně jako mezi tělem, myslí a duší.</p>
+      </div>
+      <figure class="figure split-media span-6 start-7"><img src="img/marketa-o-mne.webp" alt="Markéta Bernatová pod stromem s certifikátem v rukou" width="1000" height="1250" loading="lazy" style="object-position: 50% 28%"></figure>
+    </div>
+  </section>
+
+  <section class="section ground-surface" id="certifikace" aria-labelledby="certifikace-h">
+    <div class="wrap grid grid--top">
+      <div class="span-5">
+        <div class="section-head">
+          <h2 id="certifikace-h">Výcvik a certifikace</h2>
+          <p>Metodu jsem studovala pět let pod vedením Romany Šlezarové a Zuzany Frankové Fečkové.</p>
+        </div>
+        <ul class="rows timeline">
+          <li><span class="rows__value">2009</span><span class="rows__name">Poprvé na sezení, jako klientka</span></li>
+          <li><span class="rows__value">2021</span><span class="rows__name">Začátek studia metody Three In One Concepts®</span></li>
+          <li><span class="rows__value">21. 6. 2026</span><span class="rows__name">Certifikace Basic Consultant Facilitator, 42 hodin výcviku</span></li>
+          <li><span class="rows__value">Dnes</span><span class="rows__name">Sezení v Brně a doktorské studium v Lednici</span></li>
+        </ul>
+      </div>
+      <figure class="figure split-media span-6 start-7"><img src="img/certifikace.webp" alt="Markéta Bernatová stojí v trávě pod stromem a drží certifikát" width="1000" height="1250" loading="lazy" style="object-position: 50% 35%"></figure>
+    </div>
+  </section>
+
+  <section class="section" id="hodnoty" aria-labelledby="hodnoty-h">
+    <div class="wrap grid grid--top">
+      <div class="span-5">
+        <div class="section-head">
+          <h2 id="hodnoty-h">Na čem v práci s klienty stavím</h2>
+        </div>
+        <ul class="rows">
+          <li><span class="rows__name">Bezpečný prostor</span><p>Na sezení se můžete otevřít bez obav. Vše, co zazní, zůstává mezi námi.</p></li>
+          <li><span class="rows__name">Vaše tempo</span><p>Kdy a jak často přijdete, rozhodujete Vy. Žádný předepsaný počet sezení neexistuje.</p></li>
+          <li><span class="rows__name">Svobodná volba</span><p>Nic Vám nevnucuji. Cílem je, aby Vaše reakce byla Vaší vlastní volbou.</p></li>
+          <li><span class="rows__name">Přijetí a respekt</span><p>Ke každému přistupuji s respektem k jeho příběhu a možnostem.</p></li>
+        </ul>
+      </div>
+      <figure class="figure split-media span-6 start-7"><img src="img/hodnoty-jezirko.webp" alt="Tůňka s lekníny a kapradím na břehu" width="1000" height="1333" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <section class="section g2" id="otazky" style="--h: 2" aria-labelledby="otazky-h">
+    <div class="wrap">
+      <div class="grid grid--top">
+        <div class="span-5">
+          <div class="section-head">
+            <h2 id="otazky-h">Časté otázky ke kineziologii</h2>
+            <p>Jedno sezení trvá 60 až 90 minut a probíhá osobně v Brně. Termín platí po potvrzení telefonem nebo e-mailem.</p>
+          </div>
+          <div class="faq">
+            <details open><summary>Je možné na sezení objednat i dítě?</summary><p>Ano. S dětmi se dá pracovat samostatně nebo přes rodiče. Do 18 let doporučuji přítomnost rodiče na sezení, případně podle dohody.</p></details>
+            <details open><summary>Kde sezení probíhají?</summary><p>Osobně v Brně. Online sezení nenabízím, metoda potřebuje osobní setkání.</p></details>
+          </div>
+        </div>
+        <figure class="figure figure--faq span-6 start-7"><img src="img/otazky-les.webp" alt="Slunce prosvítá mezi kmeny smrků v lese" width="1000" height="1333" loading="lazy"></figure>
+      </div>
+      <div class="grid grid--top">
+        <div class="faq span-5">
+          <details open><summary>Mohu přijít, když beru léky nebo jsem v léčbě?</summary><p>Sezení nedoporučuji lidem v péči psychologa nebo psychiatra ani v době, kdy jste jakkoli zdravotně indisponovaní, i krátkodobě. Kineziologie nenahrazuje lékařské vyšetření, pracuje jen se stresem.</p></details>
+          <details open><summary>Může se po sezení objevit nějaká nežádoucí reakce?</summary><p>Metoda pracuje výhradně se stresem a s emocemi, které jsou s ním spojené. Neprovádím žádná vyšetření a nepředepisuji žádné léky.</p></details>
+          <details open><summary>Jak často se doporučuje sezení absolvovat?</summary><p>Počet sezení záleží na Vašich potřebách. Objednáváte se, když to sami uznáte za vhodné. Mezi sezeními doporučuji odstup aspoň 2 měsíce, aby se předchozí téma stihlo zpracovat.</p></details>
+          <details open><summary>Můžu přijít na jedno sezení a další až za rok?</summary><p>Ano. Na sezení se většinou probírá to, co Vás v tu chvíli trápí nejvíc, takže dlouhá pauza práci v rámci jednoho sezení neovlivní. Jako všude jinde ale platí, že pravidelnost pomáhá.</p></details>
+        </div>
+        <div class="span-6 start-7">
+          <figure class="figure figure--faq2"><img src="img/otazky-rybnik.webp" alt="Rybník se stromy na břehu" width="1000" height="1333" loading="lazy"></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--photo">
+      <div class="section-head--row">
+        <div>
+          <h2 id="close-h">Objednejte se na sezení v Brně</h2>
+          <p class="quote-line">Život v radosti znamená život volný, svobodný, s uvědoměním vlastní volby v každém aspektu našeho bytí.</p>
+        </div>
+        <div class="btn-row"><a class="btn btn--primary" href="mailto:kontakt@zivotsradosti.example">Napište mi e-mail</a><a class="btn btn--secondary" href="tel:+420000000000">Zavolejte mi</a></div>
+      </div>
+      <div class="close__media"><img src="img/kontakt-brno.webp" alt="Brno při západu slunce s katedrálou na Petrově" width="2000" height="909" loading="lazy" style="--pos: 50% 55%"></div>
+    </div>
+    <div class="closing__links">
+      <span class="leaf leaf--fern" aria-hidden="true"></span>
+      <div class="grid">
+        <div class="span-6 stack-5">
+          <a class="nav__logo" href="#top"><img src="img/logo.svg" alt="Markéta Bernatová, život s radostí" width="146" height="40"></a>
+          <p class="footer__lede">Kineziologie One Brain® v Brně, osobní sezení 60 až 90 minut.</p>
+        </div>
+        <div class="span-3 start-7 footer__col"><h3>Na stránce</h3><ul><li><a href="#metoda">Metoda</a></li><li><a href="#sezeni">Jak probíhá sezení</a></li><li><a href="#o-mne">O mně</a></li><li><a href="#otazky">Časté otázky</a></li></ul></div>
+        <div class="span-3 footer__col"><h3>Kontakt</h3><ul><li><a href="mailto:kontakt@zivotsradosti.example">Napsat e-mail</a></li><li><a href="tel:+420000000000">Zavolat</a></li><li>Brno</li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 Markéta Bernatová</span>
+        <span>Kineziologie nenahrazuje lékařskou ani psychologickou péči. One Brain® a Three In One Concepts® jsou ochranné známky svých vlastníků.</span>
+      </div>
+    </div>
+  </div>
+</footer>
+<nav class="actionbar" aria-label="Rychlý kontakt">
+  <a class="btn btn--primary" href="mailto:kontakt@zivotsradosti.example">Napište mi e-mail</a>
+  <a class="btn btn--secondary" href="tel:+420000000000">Zavolejte mi</a>
+</nav>
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+</body>
+</html>
